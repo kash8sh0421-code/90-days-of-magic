@@ -1,0 +1,428 @@
+/* ==========================
+   90 DAYS OF MAGIC ✨🧿
+   FINAL STYLE.CSS
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    min-height:100vh;
+    overflow-x:hidden;
+
+    background:
+    linear-gradient(
+    180deg,
+    #3d0000 0%,
+    #6b001b 40%,
+    #180014 100%);
+
+    color:white;
+
+    position:relative;
+}
+
+/* PAGE SYSTEM */
+
+.page{
+    position:absolute;
+    inset:0;
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    padding:30px;
+
+    text-align:center;
+
+    z-index:5;
+}
+
+.page.active{
+    display:flex;
+}
+
+.content{
+    width:100%;
+    max-width:1000px;
+}
+
+/* TYPOGRAPHY */
+
+h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+h2{
+    font-size:2rem;
+    margin-top:20px;
+}
+
+h3{
+    font-size:1.4rem;
+    margin-bottom:15px;
+}
+
+p{
+    line-height:1.8;
+    margin:15px 0;
+}
+
+/* INTRO */
+
+#countdown{
+    font-size:5rem;
+    font-weight:700;
+    color:#ffd6f7;
+    margin-top:20px;
+}
+
+/* BUTTONS */
+
+button{
+    border:none;
+    cursor:pointer;
+
+    padding:14px 28px;
+
+    border-radius:40px;
+
+    color:white;
+
+    font-weight:600;
+
+    background:
+    linear-gradient(
+    135deg,
+    #ff2d55,
+    #ff66cc);
+
+    transition:.3s;
+}
+
+button:hover{
+    transform:
+    translateY(-3px)
+    scale(1.03);
+}
+
+.btn-group{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+
+    margin-top:30px;
+}
+
+.nextBtn{
+    margin-top:30px;
+}
+
+/* OPTIONS */
+
+.option-grid{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:18px;
+
+    margin-top:25px;
+}
+
+/* ANSWER */
+
+#answerText{
+    margin-top:25px;
+    color:#ffd6ff;
+    font-weight:600;
+}
+
+/* QUALITIES */
+
+.qualities{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:16px;
+
+    margin-top:30px;
+}
+
+.card{
+    padding:18px;
+
+    border-radius:18px;
+
+    background:
+    rgba(255,255,255,.08);
+
+    border:
+    1px solid rgba(255,255,255,.15);
+
+    backdrop-filter:blur(10px);
+
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+
+    background:
+    rgba(255,255,255,.14);
+}
+
+/* GALLERY */
+
+.gallery{
+    margin-top:25px;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(180px,1fr));
+
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+
+    height:auto;
+
+    max-height:350px;
+
+    object-fit:contain;
+
+    border-radius:16px;
+
+    border:4px solid white;
+
+    background:white;
+
+    padding:6px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.4);
+
+    transition:.4s;
+}
+
+.gallery img:hover{
+    transform:
+    rotate(2deg)
+    scale(1.04);
+}
+
+/* GIFT */
+
+#giftBtn{
+    font-size:1.1rem;
+
+    padding:22px 34px;
+
+    animation:pulse 2s infinite;
+}
+
+/* FINAL MESSAGE */
+
+.final-message{
+    max-height:80vh;
+    overflow-y:auto;
+
+    padding-right:10px;
+}
+
+/* COUNTER */
+
+#magicCounter{
+    font-size:4rem;
+    font-weight:700;
+
+    margin:25px 0;
+
+    color:#ffd7ff;
+
+    text-shadow:
+    0 0 15px #ff66ff;
+}
+
+/* MUSIC BUTTON */
+
+#musicBtn{
+    position:fixed;
+
+    top:20px;
+    right:20px;
+
+    width:60px;
+    height:60px;
+
+    border-radius:50%;
+
+    z-index:999;
+}
+
+/* HEARTS */
+
+#heart-container{
+    position:fixed;
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:2;
+}
+
+.heart{
+    position:absolute;
+
+    color:#c86cff;
+
+    animation:
+    floatHeart linear forwards;
+}
+
+/* RAIN */
+
+.rain{
+    display:none;
+}
+
+    pointer-events:none;
+
+    z-index:1;
+
+    background-image:
+    repeating-linear-gradient(
+    transparent,
+    transparent 12px,
+    rgba(255,255,255,.08) 13px,
+    rgba(255,255,255,.08) 14px);
+
+    animation:
+    rainMove .4s linear infinite;
+}
+
+/* MOUNTAINS */
+
+.mountains{
+    position:fixed;
+
+    left:0;
+    right:0;
+    bottom:0;
+
+    height:220px;
+
+    z-index:0;
+
+    background:
+    linear-gradient(
+    to top,
+    #080808,
+    #1a1a1a);
+
+    clip-path:
+    polygon(
+    0% 100%,
+    0% 70%,
+    15% 45%,
+    28% 75%,
+    42% 35%,
+    58% 78%,
+    72% 40%,
+    85% 70%,
+    100% 50%,
+    100% 100%);
+}
+
+/* FOREVER */
+
+#promiseBox{
+    display:none;
+    margin-top:30px;
+}
+
+#promiseBox.show{
+    display:block;
+}
+
+/* ANIMATIONS */
+
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.05);}
+    100%{transform:scale(1);}
+}
+
+@keyframes rainMove{
+    from{
+        background-position:0 0;
+    }
+    to{
+        background-position:0 120px;
+    }
+}
+
+@keyframes floatHeart{
+    from{
+        transform:
+        translateY(100vh)
+        scale(.8);
+        opacity:1;
+    }
+
+    to{
+        transform:
+        translateY(-120px)
+        scale(1.4);
+        opacity:0;
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    h1{
+        font-size:2rem;
+    }
+
+    h2{
+        font-size:1.4rem;
+    }
+
+    p{
+        font-size:.95rem;
+    }
+
+    #countdown{
+        font-size:3.8rem;
+    }
+
+    #magicCounter{
+        font-size:2.4rem;
+    }
+
+    .gallery img{
+        height:220px;
+    }
+}

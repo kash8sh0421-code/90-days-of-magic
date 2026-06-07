@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>90 Days of Magic ✨🧿</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Rain -->
+<div class="rain"></div>
+
+<!-- Purple Hearts -->
+<div id="heart-container"></div>
+
+<!-- Mountain -->
+<div class="mountains"></div>
+
+<!-- Music -->
+<audio id="bgMusic" loop>
+<source src="darkhaast.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicBtn" onclick="toggleMusic()">
+🎵
+</button>
+
+<!-- INTRO -->
+
+<section class="page active" id="intro">
+
+<div class="intro-box">
+
+<h3>For My Queen 👑</h3>
+
+<h1>90 Days of Magic ✨🧿</h1>
+
+<p>Created by your Sirr Jiii ❤️</p>
+
+<div id="countdown">3</div>
+
+</div>
+
+</section>
+
+<!-- PAGE 1 -->
+
+<section class="page" id="page1">
+
+<div class="content">
+
+<h1>Welcome Buddy ❤️</h1>
+
+<p>Ready for a tiny journey?</p>
+
+<div class="btn-group">
+
+<button onclick="nextPage(2)">
+Yes ❤️
+</button>
+
+<button onclick="nextPage(2)">
+Absolutely Yes ❤️
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PAGE 2 -->
+
+<section class="page" id="page2">
+
+<div class="content">
+
+<h1>
+Do you know what happened
+3 months ago? 🌙
+</h1>
+
+<div class="option-grid">
+
+<button onclick="showAnswer()">
+The most precious decision
+of my life ❤️
+</button>
+
+<button onclick="showAnswer()">
+A chance to start a whole
+new life ✨
+</button>
+
+<button onclick="showAnswer()">
+The first time I truly let
+someone into my heart 💫
+</button>
+
+<button onclick="showAnswer()">
+All of the above...
+and something even more magical
+than words can describe 🌙
+</button>
+
+</div>
+
+<p id="answerText"></p>
+
+</div>
+
+</section>
+
+<!-- PAGE 3 -->
+
+<section class="page" id="page3">
+
+<div class="content">
+
+<h1>
+What makes you so special,
+My Queen? 👑
+</h1>
+
+<div class="qualities">
+
+<div class="card">Your Smile 😊</div>
+
+<div class="card">Your Clingy Nature 🥺</div>
+
+<div class="card">
+The Way You Make Ordinary Days Special ✨
+</div>
+
+<div class="card">Your Presence ❤️</div>
+
+<div class="card">Your Voice 🎶</div>
+
+<div class="card">Your Touch 🤍</div>
+
+<div class="card">Your Understanding 🌹</div>
+
+<div class="card">Your Hug 🫂</div>
+
+<div class="card">Your Kiss 💋</div>
+
+<div class="card">
+Your Hands Holding Mine 🤝
+</div>
+
+<div class="card">
+Everything Feels Magical ✨
+</div>
+
+</div>
+
+<button class="nextBtn"
+onclick="nextPage(4)">
+Continue ❤️
+</button>
+
+</div>
+
+</section>
+
+<!-- PAGE 4 -->
+
+<section class="page" id="page4">
+
+<div class="content">
+
+<h1>Our Beautiful Memories 📸</h1>
+
+<div class="gallery">
+
+<img src="photo1.jpg">
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+<img src="photo4.jpg">
+<img src="photo5.jpg">
+<img src="photo6.jpg">
+<img src="photo7.jpg">
+
+</div>
+
+<button class="nextBtn"
+onclick="nextPage(5)">
+Continue ❤️
+</button>
+
+</div>
+
+</section>
+
+<!-- PAGE 5 -->
+
+<section class="page" id="page5">
+
+<div class="content">
+
+<h1>🎁</h1>
+
+<button id="giftBtn"
+onclick="nextPage(6)">
+
+Aapke Sirr Jiii ki taraf se
+Madam Jiii ke liye
+pyaara sa gift 🎁
+
+</button>
+
+</div>
+
+</section>
+
+<!-- PAGE 6 -->
+
+<section class="page" id="page6">
+
+<div class="content final-message">
+
+<h1>Happy 3 Months ❤️</h1>
+
+<p>
+These 3 months may sound small
+on a calendar,
+but they've given me countless
+reasons to smile.
+</p>
+
+<p>
+Thank you for being my best friend,
+my favorite person,
+my love,
+my girl,
+and someone I care about deeply.
+</p>
+
+<p>
+These 3 months have felt nothing
+less than magical.
+</p>
+
+<p>
+Every moment with you feels like
+a little piece of heaven.
+</p>
+
+<p>
+And as these 3 months pass by,
+I promise that I'll always try
+to be your forever. 🤞🏻
+</p>
+
+<h2>
+I Love You Sooo Much,
+Elaichi Jii ❤️
+</h2>
+
+<button class="nextBtn"
+onclick="nextPage(7)">
+One More Thing ❤️
+</button>
+
+</div>
+
+</section>
+
+<!-- PAGE 7 -->
+
+<section class="page" id="page7">
+
+<div class="content">
+
+<h1>Time Together ⏳</h1>
+
+<div id="magicCounter">
+
+90 Days ❤️
+
+</div>
+
+<p>
+Because my love for you
+doesn't have an ending ❤️
+</p>
+
+<button class="nextBtn"
+onclick="nextPage(8)">
+Continue ❤️
+</button>
+
+</div>
+
+</section>
+
+<!-- PAGE 8 -->
+
+<section class="page" id="page8">
+
+<div class="content">
+
+<h1>
+One More Thing... ❤️
+</h1>
+
+<p>
+Will you continue this journey
+with me,
+My Queen? ♾️
+</p>
+
+<button id="foreverBtn"
+onclick="showForever()">
+Forever ❤️
+</button>
+
+<<div id="promiseBox">
+
+    <h2>
+        Promise Accepted 🤞🏻❤️
+    </h2>
+
+    <p id="typedLove"></p>
+
+    <p>
+        No matter how many days pass,
+        you will always be my Buddy,
+        my Queen,
+        my favorite person,
+        and my forever ❤️
+    </p>
+
+    <p>
+        Happy 90 Days,
+        Elaichi Jii ✨🧿
+    </p>
+
+</div>
+
+<p>
+No matter how many days pass,
+you will always be my Buddy,
+my Queen,
+my favorite person,
+and my forever ❤️
+</p>
+
+<p>
+Happy 90 Days,
+Elaichi Jii ✨🧿
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
